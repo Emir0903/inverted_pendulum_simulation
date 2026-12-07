@@ -13,7 +13,7 @@ Developed as a Differential Equations course assignment.
 With cart mass $M$, pendulum mass $m$, rod length $l$, applied force $f$ and angle $\theta$
 measured from the upright position:
 
-$$\ddot{x} = \frac{f + m l \sin\theta \, \dot{\theta}^2 - m g \sin\theta \cos\theta}{M + m \sin^2\theta}$$
+$$\ddot{x} = \frac{f + m l \sin\theta \dot{\theta}^2 - m g \sin\theta \cos\theta}{M + m \sin^2\theta}$$
 
 $$\ddot{\theta} = \frac{g \sin\theta - \ddot{x} \cos\theta}{l}$$
 
